@@ -1,8 +1,12 @@
 appimagelauncher
 brave-origin-bin
+carbonyl-bin
+claude-desktop
 dbx-bin
 driftmusic-git
+lunar-client-bin
 opencode-beta
 qogir-icon-theme
+terminal-browser-bin
 unityhub
 yay

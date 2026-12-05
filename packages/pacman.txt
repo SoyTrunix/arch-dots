@@ -1,4 +1,3 @@
-alacritty
 ark
 base
 base-devel
@@ -34,6 +33,7 @@ hyprlock
 hyprpaper
 intel-ucode
 kdenlive
+kitty
 libnotify
 libpulse
 libxml2-legacy

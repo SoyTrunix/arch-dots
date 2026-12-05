@@ -18,7 +18,7 @@ hl.monitor({ output = "", mode = "highrr", position = "auto", scale = 1 })
 ---- MY PROGRAMS ----
 ---------------------
 
-local terminal = "alacritty"
+local terminal = "kitty"
 local fileMgr  = "thunar"
 local menu     = "rofi -show drun -theme " .. home .. "/.config/rofi/theme.rasi -i -fade-in 150"
 

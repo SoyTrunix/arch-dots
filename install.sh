@@ -5,15 +5,14 @@
 set -euo pipefail
 
 DOTS="$(cd "$(dirname "$0")" && pwd)"
-BACKUP="$HOME/dots-backup-$(date +%F-%H%M)"
 
-# Copia src -> dst. Si dst ya existe, decide qué hacer con lo que había.
+# Copia src -> dst. Si dst ya existe, lo reemplaza por la versión del repo.
 place() {
     local src="$1" dst="$2"
     mkdir -p "$(dirname "$dst")"
     if [[ -e "$dst" || -L "$dst" ]]; then
-        # TODO(human): decidir qué hacer con el archivo/carpeta que ya existe en $dst
-        :
+        # Ya existe: se reemplaza por la versión del repo
+        rm -rf "$dst"
     fi
     cp -a "$src" "$dst"
 }

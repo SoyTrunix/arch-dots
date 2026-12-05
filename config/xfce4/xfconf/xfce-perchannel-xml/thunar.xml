@@ -1,0 +1,31 @@
+<?xml version="1.1" encoding="UTF-8"?>
+
+<channel name="thunar" version="1.0">
+  <property name="last-view" type="string" value="ThunarDetailsView"/>
+  <property name="last-icon-view-zoom-level" type="string" value="THUNAR_ZOOM_LEVEL_100_PERCENT"/>
+  <property name="last-window-maximized" type="bool" value="true"/>
+  <property name="last-show-hidden" type="bool" value="true"/>
+  <property name="last-separator-position" type="int" value="189"/>
+  <property name="last-statusbar-visible" type="bool" value="true"/>
+  <property name="last-menubar-visible" type="bool" value="false"/>
+  <property name="misc-single-click" type="bool" value="false"/>
+  <property name="default-view" type="string" value="ThunarDetailsView"/>
+  <property name="misc-directory-specific-settings" type="bool" value="true"/>
+  <property name="misc-use-csd" type="bool" value="false"/>
+  <property name="last-details-view-zoom-level" type="string" value="THUNAR_ZOOM_LEVEL_25_PERCENT"/>
+  <property name="last-details-view-column-widths" type="string" value="50,50,147,138,92,93,50,50,251,50,50,89,50,548"/>
+  <property name="hidden-bookmarks" type="array">
+    <value type="string" value="file:///home/emanuel/Desktop"/>
+    <value type="string" value="network:///"/>
+    <value type="string" value="recent:///"/>
+    <value type="string" value="computer:///"/>
+  </property>
+  <property name="misc-symbolic-icons-in-toolbar" type="bool" value="false"/>
+  <property name="last-toolbar-items" type="string" value="menu:1,back:0,forward:0,open-parent:1,open-home:0,new-tab:0,new-window:0,toggle-split-view:0,undo:0,redo:0,zoom-out:0,zoom-in:0,zoom-reset:0,view-as-icons:0,view-as-detailed-list:0,view-as-compact-list:0,view-switcher:0,location-bar:1,reload:0,search:0,uca-action-1795983988207620-1:0"/>
+  <property name="misc-expandable-folders" type="bool" value="true"/>
+  <property name="misc-symbolic-icons-in-sidepane" type="bool" value="true"/>
+  <property name="shortcuts-icon-emblems" type="bool" value="true"/>
+  <property name="shortcuts-icon-size" type="string" value="THUNAR_ICON_SIZE_16"/>
+  <property name="last-window-width" type="int" value="948"/>
+  <property name="last-window-height" type="int" value="1039"/>
+</channel>

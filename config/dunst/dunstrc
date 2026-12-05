@@ -1,0 +1,71 @@
+# Paleta sincronizada con waybar, rofi y los bordes de Hyprland
+#   fondo #181818 (consola) · texto crema #f2e3c9 · acento naranja #f0843c
+
+[global]
+    # Posición: esquina inferior derecha del monitor con foco
+    follow = mouse
+    origin = bottom-right
+    offset = (12, 12)
+
+    width = (280, 380)
+    height = (0, 200)
+    notification_limit = 5
+    gap_size = 6
+    padding = 12
+    horizontal_padding = 14
+    text_icon_padding = 12
+
+    frame_width = 1
+    corner_radius = 8
+    separator_height = 1
+    separator_color = frame
+
+    font = JetBrainsMono Nerd Font 10
+    format = "<b>%s</b>\n%b"
+    alignment = left
+    vertical_alignment = center
+    ellipsize = end
+    word_wrap = yes
+
+    icon_position = left
+    min_icon_size = 32
+    max_icon_size = 48
+
+    # Barra de progreso (volumen / brillo)
+    progress_bar = true
+    progress_bar_height = 6
+    progress_bar_frame_width = 0
+    progress_bar_min_width = 150
+    progress_bar_max_width = 380
+    progress_bar_corner_radius = 3
+
+    highlight = "#f0843c"
+    show_age_threshold = 60
+    stack_duplicates = true
+    hide_duplicate_count = false
+    show_indicators = no
+
+    mouse_left_click = do_action, close_current
+    mouse_middle_click = close_all
+    mouse_right_click = close_current
+
+[urgency_low]
+    background = "#181818"
+    foreground = "#a89880"
+    frame_color = "#5a4636"
+    highlight = "#d9a066"
+    timeout = 4
+
+[urgency_normal]
+    background = "#181818"
+    foreground = "#f2e3c9"
+    frame_color = "#f0843c"
+    highlight = "#f0843c"
+    timeout = 6
+
+[urgency_critical]
+    background = "#181818"
+    foreground = "#f2e3c9"
+    frame_color = "#e2654a"
+    highlight = "#e2654a"
+    timeout = 0

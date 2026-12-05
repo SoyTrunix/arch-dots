@@ -1,0 +1,136 @@
+/* Paleta cozy: naranjas cálidos */
+@define-color bg    #181818;  /* mismo fondo que la consola */
+@define-color fg    #e6d3b3;  /* crema            */
+@define-color blk   #2b2119;  /* café             */
+@define-color red   #e2654a;  /* terracota        */
+@define-color grn   #d9a066;  /* caramelo         */
+@define-color ylw   #f2b866;  /* miel             */
+@define-color blu   #e8925c;  /* durazno          */
+@define-color mag   #f0843c;  /* naranja          */
+@define-color cyn   #ffb26b;  /* mandarina suave  */
+@define-color brblk #5a4636;  /* separadores      */
+@define-color white #f2e3c9;  /* crema claro      */
+
+* {
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+window#waybar {
+    background-color: @bg;
+    color: @fg;
+}
+
+#workspaces button {
+    padding: 0 2px;
+    color: @cyn;
+    background: transparent;
+    border-bottom: 2px solid @bg;
+    border-radius: 0px;
+}
+#workspaces button.active {
+    color: @cyn;
+    border-bottom: 2px solid @mag;
+    border-radius: 0px;
+}
+#workspaces button.empty {
+    color: @white;
+    border-radius: 0px;
+}
+#workspaces button.empty.active {
+    color: @cyn;
+    border-bottom: 2px solid @mag;
+    border-radius: 0px;
+}
+
+#workspaces button.urgent {
+    background-color: @red;
+    border-radius: 0px;
+}
+
+#clock,
+#custom-sep,
+#battery,
+#cpu,
+#memory,
+#disk,
+#network,
+#wireplumber,
+#mpris,
+#tray {
+    padding: 0 8px;
+    color: @white;
+}
+
+#custom-sep {
+    color: @brblk;
+}
+
+#clock {
+    color: @cyn;
+    border-bottom: 0px solid @cyn;
+}
+
+#wireplumber {
+    color: @mag;
+    border-bottom: 0px solid @mag;
+}
+
+#wireplumber.muted {
+    color: @red;
+    border-bottom: 0px solid @red;
+}
+
+#mpris {
+    color: @grn;
+    border-bottom: 0px solid @grn;
+}
+
+#battery {
+    color: @mag;
+    border-bottom: 0px solid @mag;
+}
+
+#disk {
+    color: @ylw;
+    border-bottom: 0px solid @ylw;
+}
+
+#memory {
+    color: @mag;
+    border-bottom: 0px solid @mag;
+}
+
+#cpu {
+    color: @grn;
+    border-bottom: 0px solid @grn;
+}
+
+#network {
+    color: @blu;
+    border-bottom: 0px solid @blu;
+}
+
+#network.disconnected {
+    background-color: @red;
+}
+
+#tray {
+    background-color: transparent;
+    border-bottom: 0px solid @blu;
+}
+
+#custom-arch {
+  font-size: 15px;
+  color: @grn;
+}
+
+#custom-cpucat {
+  font-family: "Waycat", monospace;
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  padding-left: 8px;
+  padding-right: 8px;
+}

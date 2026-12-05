@@ -1,0 +1,8 @@
+appimagelauncher
+brave-origin-bin
+dbx-bin
+driftmusic-git
+opencode-beta
+qogir-icon-theme
+unityhub
+yay

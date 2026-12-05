@@ -1,0 +1,56 @@
+/* Fondo igual a la consola (#181818) */
+@define-color theme_bg_color #181818;
+@define-color theme_base_color #181818;
+
+window.background, .background,
+dialog .dialog-vbox,
+.view, iconview, treeview.view, textview text,
+scrolledwindow viewport,
+.sidebar, placessidebar, placessidebar list, placessidebar row,
+notebook > stack, notebook > header,
+headerbar, .titlebar, toolbar, menubar, .toolbar,
+statusbar, .frame {
+    background-color: #181818;
+    background-image: none;
+}
+
+headerbar, .titlebar {
+    box-shadow: none;
+    border-color: #2a2a2a;
+}
+
+.view:selected, iconview:selected, treeview.view:selected,
+placessidebar row:selected {
+    background-color: #3a3a3a;
+}
+
+/* Caja de la ruta y otros campos de texto */
+entry {
+    background-color: #181818;
+    background-image: none;
+    border: 1px solid #2a2a2a;
+    box-shadow: none;
+}
+entry:focus {
+    border-color: #f0843c;
+}
+
+/* Encabezados de columna (Name, Size, Type...) */
+treeview.view header button,
+treeview.view header button:hover,
+columnview > header > button {
+    background-color: #181818;
+    background-image: none;
+    box-shadow: none;
+    border-color: #2a2a2a;
+}
+treeview.view header button:hover {
+    background-color: #222222;
+}
+
+/* Botones de la barra de Thunar */
+headerbar button, toolbar button, .toolbar button {
+    background-color: transparent;
+    background-image: none;
+    box-shadow: none;
+}

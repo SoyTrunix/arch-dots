@@ -1,0 +1,18 @@
+[Default Applications]
+text/html=brave-origin.desktop
+x-scheme-handler/http=brave-origin.desktop
+x-scheme-handler/https=brave-origin.desktop
+x-scheme-handler/about=brave-origin.desktop
+x-scheme-handler/unknown=brave-origin.desktop
+x-scheme-handler/claude-cli=claude-code-url-handler.desktop
+x-scheme-handler/lunarclient=lunarclient.desktop
+x-scheme-handler/discord-671636579701358592=lunarclient.desktop
+x-scheme-handler/discord-1520287571744133241=discord-1520287571744133241.desktop
+x-scheme-handler/unityhub=unityhub.desktop
+x-scheme-handler/dbx=dbx-handler.desktop
+application/octet-stream=org.kde.ark.desktop
+
+[Added Associations]
+x-scheme-handler/unityhub=unityhub.desktop;
+application/octet-stream=org.kde.ark.desktop;
+video/mp4=mpv.desktop;org.kde.kdenlive.desktop;

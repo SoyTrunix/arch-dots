@@ -34,6 +34,12 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("dunst")
 	hl.exec_cmd("wl-paste --type text --watch cliphist store")
 	hl.exec_cmd("wl-paste --type image --watch cliphist store")
+	-- Listener de eventos de Hyprland (ver display-watcher.sh): reactiva el
+	-- panel interno (eDP-*) si se desconecta el monitor externo mientras
+	-- estaba elegido "solo externo" y la laptop queda sin ninguna pantalla
+	-- activa. Lockfile propio via flock, sobrevive reinicios de Hyprland
+	-- sin duplicarse. Log en ~/.cache para debug.
+	hl.exec_cmd(hyprDir .. "/display-watcher.sh >> " .. home .. "/.cache/hypr-display-watcher.log 2>&1 &")
 end)
 
 -------------------------------

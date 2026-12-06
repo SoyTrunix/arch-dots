@@ -12,28 +12,20 @@
 
 set -euo pipefail
 
+# shellcheck source=display-common.sh
+source "$(dirname "${BASH_SOURCE[0]}")/display-common.sh"
+
 ROFI="rofi -dmenu -fade-in 150 -theme $HOME/.config/rofi/theme.rasi -i"
 
-MONITORS_JSON="$(hyprctl monitors all -j)"
+MONITORS_JSON="$(get_monitors_json)"
 
 # --- Identificar laptop (eDP-*) y externo(s) ---
-LAPTOP="$(echo "$MONITORS_JSON" | python3 -c '
-import json, sys
-data = json.load(sys.stdin)
-for m in data:
-    if m["name"].startswith("eDP"):
-        print(m["name"])
-        break
-')"
+# (deteccion extraida a display-common.sh para compartirla con
+# display-watcher.sh, que necesita la misma logica para reactivar el
+# monitor interno cuando se desconecta el externo)
+LAPTOP="$(detect_laptop "$MONITORS_JSON")"
 
-EXTERNAL="$(echo "$MONITORS_JSON" | python3 -c '
-import json, sys
-data = json.load(sys.stdin)
-for m in data:
-    if not m["name"].startswith("eDP"):
-        print(m["name"])
-        break
-')"
+EXTERNAL="$(detect_external "$MONITORS_JSON")"
 
 MONITOR_COUNT="$(echo "$MONITORS_JSON" | python3 -c 'import json,sys; print(len(json.load(sys.stdin)))')"
 

@@ -173,6 +173,7 @@ hl.bind(mainMod .. " + N", hl.dsp.exec_cmd(
 	'dunstctl set-paused toggle; dunstctl history-clear; notify-send -h "string:x-dunst-stack-tag:dnd-toggle" -t 2000 "Notifications" "$(dunstctl is-paused | grep -q true && echo Disabled || echo Enabled)"'))
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd(hyprDir .. "/network-menu.sh"))
 hl.bind(mainMod .. " + period", hl.dsp.exec_cmd("rofimoji --action copy --selector rofi"))
+hl.bind(mainMod .. " + X", hl.dsp.exec_cmd(hyprDir .. "/display-menu.sh"))
 
 -- Ventanas
 hl.bind(mainMod .. " + Q", hl.dsp.window.close())
@@ -195,7 +196,11 @@ end
 -- Mouse: mover y redimensionar ventanas
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(), mouse)
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), mouse)
-hl.bind(mainMod .. " + X", hl.dsp.window.resize(), mouse)
+-- SUPER + X reubicado a SUPER + ALT + X: resize de ventanas por teclado+mouse
+-- (equivalente a mantener SUPER+ALT+X y arrastrar con el mouse). Se libero
+-- SUPER + X porque ahora abre el menu de disposicion de pantallas (abajo).
+-- SUPER + ALT + X no estaba en uso y mantiene la mnemotecnia de la "X".
+hl.bind(mainMod .. " + ALT + X", hl.dsp.window.resize(), mouse)
 
 -- Capturas
 hl.bind("Print", hl.dsp.exec_cmd('grim -g "$(slurp)" - | wl-copy'))

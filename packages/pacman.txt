@@ -21,9 +21,9 @@ grim
 grub
 gst-libav
 gst-plugin-pipewire
-gst-plugin-va
 gst-plugins-bad
 gst-plugins-good
+gst-plugin-va
 gvfs
 gvfs-gphoto2
 gvfs-mtp
@@ -61,6 +61,7 @@ polkit-gnome
 postgresql
 power-profiles-daemon
 prismlauncher
+python
 python-pip
 qt5-declarative
 qt5-graphicaleffects

@@ -4,7 +4,6 @@ base-devel
 bluez
 bluez-utils
 brightnessctl
-btop
 calc
 cliphist
 ddcutil
@@ -32,7 +31,6 @@ hyprland
 hyprlock
 hyprpaper
 intel-ucode
-kdenlive
 kitty
 libnotify
 libpulse
@@ -42,7 +40,6 @@ linux-firmware
 mission-center
 mkinitcpio
 mlt
-nano
 networkmanager
 nodejs-lts-krypton
 noise-suppression-for-voice

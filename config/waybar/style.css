@@ -1,5 +1,5 @@
 /* Paleta cozy: naranjas cálidos */
-@define-color bg    #181818;  /* mismo fondo que la consola */
+@define-color bg    rgba(24, 24, 24, 0.85);  /* fondo con un poco de transparencia */
 @define-color fg    #e6d3b3;  /* crema            */
 @define-color blk   #2b2119;  /* café             */
 @define-color red   #e2654a;  /* terracota        */

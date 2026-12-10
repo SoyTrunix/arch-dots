@@ -1,0 +1,4 @@
+# Específicos de máquina / vendored
+config/fish/fish_variables
+config/spicetify/CustomApps/
+config/spicetify/Extensions/

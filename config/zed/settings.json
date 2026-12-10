@@ -37,4 +37,12 @@
     "light": "One Light",
     "dark": "VSCode Dark Modern",
   },
+  "context_servers": {
+    "browse": {
+      "command": "/home/emanuel/.local/bin/browse",
+      "args": [
+        "mcp"
+      ]
+    }
+  },
 }

@@ -100,7 +100,7 @@ hl.animation({ leaf = "windows",    enabled = true, speed = 3, bezier = "myBezie
 hl.animation({ leaf = "windowsOut", enabled = true, speed = 3, bezier = "default", style = "popin 80%" })
 hl.animation({ leaf = "border",     enabled = false })
 hl.animation({ leaf = "fade",       enabled = true, speed = 3, bezier = "default" })
-hl.animation({ leaf = "workspaces", enabled = true, speed = 3, bezier = "default", style = "slidefade" })
+hl.animation({ leaf = "workspaces", enabled = true, speed = 3, bezier = "default", style = "slide" })
 
 ----------------
 ---- LAYOUT ----

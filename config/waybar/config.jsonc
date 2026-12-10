@@ -2,16 +2,13 @@
     "spacing": 4,
 
     "modules-left": [
-        "custom/sep",
         "custom/arch",
         "custom/sep",
-        "hyprland/workspaces",
-        "custom/sep",
+        "hyprland/workspaces"
     ],
     "modules-center": [],
 
     "modules-right": [
-        "custom/sep",
         "tray",
         "custom/sep",
         "wireplumber",
@@ -24,8 +21,7 @@
         "custom/sep",
         "network",
         "custom/sep",
-        "clock",
-        "custom/sep"
+        "clock"
     ],
 
     "hyprland/workspaces": {
@@ -36,7 +32,7 @@
     },
 
     "custom/arch": {
-        "format": "Arch",
+        "format": " Arch",
         "tooltip": false
     },
 
@@ -63,7 +59,8 @@
     },
 
     "clock": {
-        "format-alt": "{:%Y/%m/%d}"
+        "format-alt": "{:%Y/%m/%d}",
+	"tooltip": false
     },
 
     "cpu": {
@@ -90,7 +87,7 @@
         },
         "format": "Bat: {capacity}%",
         "format-plugged": "{capacity}%",
-        "format-time": "{H}:{M}",
+        "format-time": "{H}:{M}"
     },
 
     "network": {
@@ -100,6 +97,7 @@
 
     "custom/sep": {
         "format": "|",
-        "interval": "once"
+        "interval": "once",
+	"tooltip": false
     }
 }
